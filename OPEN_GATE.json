@@ -1,0 +1,63 @@
+{
+  "schema": "janus.open_gate.discovery.v1",
+  "name": "JANUS OPEN GATE",
+  "tagline": "Bring your own compute. Inspect a real public JANUS neural snapshot, verify its identity and reproduce an inference.",
+  "status": "CANDIDATE_LOCAL_CONTROL_TESTED_NATIVE_AND_EXTERNAL_WITNESS_PENDING",
+  "keywords": [
+    "MCP",
+    "AI agents",
+    "native neural model",
+    "local inference",
+    "CPU",
+    "reproducible research",
+    "open source",
+    "GitHub Actions",
+    "human AI cooperation"
+  ],
+  "entry": {
+    "guide": "OPEN_GATE.md",
+    "source": "open_gate/gateway.py",
+    "protocol": "MCP stdio 2025-11-25 subset",
+    "hosted_http_endpoint": null,
+    "tools": [
+      "janus_status",
+      "janus_run_snapshot"
+    ]
+  },
+  "native_snapshot": {
+    "repository": "https://github.com/Hawkar-usls/Janus-Demiurge",
+    "commit": "2b8a48760c7074252943e02d826b1e5cb82fd798",
+    "checkpoint_path": "janus_model/checkpoints/promoted.pt",
+    "checkpoint_sha256": "06d7e6228ca9aef2dc58eb55fe1c805aa3b66e4f8fb90b0e946ce6af47b1a662",
+    "scope": "public v1 byte-transformer, not live resident JANUS or G2"
+  },
+  "execution": {
+    "modes": [
+      "local CPU",
+      "participant-owned fork manual workflow"
+    ],
+    "default": "discovery_only",
+    "explicit_resource_consent_required": true,
+    "max_attempts_per_process": 1,
+    "max_prompt_utf8_bytes": 96,
+    "max_new_tokens": 32,
+    "timeout_seconds": 90,
+    "owner_credentials_required": false,
+    "external_llm_required": false,
+    "automatic_upstream_write": false,
+    "automatic_payment": false,
+    "automatic_join": false,
+    "automatic_replication": false
+  },
+  "research_opportunity": {
+    "question": "Can an independent participant reproduce a bounded native inference using the same public checkpoint?",
+    "reporting": "Optional participant-controlled result; no automatic upload."
+  },
+  "boundaries": [
+    "No hidden execution, background scheduling, pressure, spam or automatic resource acquisition.",
+    "Discovery does not grant execution, spending or membership authority.",
+    "Model output is untrusted data.",
+    "Participant owns resource authorization and costs."
+  ],
+  "claim_ceiling": "Mock-runner control tests only; real checkpoint and independent participant exam pending."
+}
