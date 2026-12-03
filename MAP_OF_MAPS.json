@@ -15,7 +15,8 @@
     "github_graph": "HAWKAR_GITHUB_JANUS_GRAPH.json",
     "meta_registry_bridge": "META_REGISTRY_BRIDGE.json",
     "ecosystem": "JANUS_ECOSYSTEM.json",
-    "final_polish_audit": "FINAL_POLISH_AUDIT.md"
+    "final_polish_audit": "FINAL_POLISH_AUDIT.md",
+    "open_gate": "OPEN_GATE.json"
   },
   "identity_and_origin": {
     "first_follower": "FIRST_FOLLOWER.md",

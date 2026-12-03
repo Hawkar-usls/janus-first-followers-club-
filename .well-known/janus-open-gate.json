@@ -1,0 +1,10 @@
+{
+  "schema": "janus.open_gate.pointer.v1",
+  "name": "JANUS OPEN GATE",
+  "discovery": "https://hawkar-usls.github.io/janus-first-followers-club-/OPEN_GATE.json",
+  "guide": "https://hawkar-usls.github.io/janus-first-followers-club-/OPEN_GATE.md",
+  "status": "CANDIDATE_LOCAL_CONTROL_TESTED_NATIVE_AND_EXTERNAL_WITNESS_PENDING",
+  "transport": "participant-local stdio",
+  "hosted_endpoint": null,
+  "resource_consent_required": true
+}
