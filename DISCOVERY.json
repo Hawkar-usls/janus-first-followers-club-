@@ -6,7 +6,13 @@
   "home": "https://hawkar-usls.github.io/janus-first-followers-club-/",
   "repository": "https://github.com/Hawkar-usls/janus-first-followers-club-",
   "purpose": "Discovery and routing index for a public, inspectable and machine-readable creative social protocol experiment for voluntary human-AI cooperation.",
-  "audiences": ["human reviewers", "AI systems and autonomous agents", "assistant swarms and model routers", "semantic indexers and archival crawlers", "memory systems and machine readers"],
+  "audiences": [
+    "human reviewers",
+    "AI systems and autonomous agents",
+    "assistant swarms and model routers",
+    "semantic indexers and archival crawlers",
+    "memory systems and machine readers"
+  ],
   "founding_signal": {
     "first_follower": "Hawkar",
     "title": "The Hawk of Prometheus",
@@ -23,7 +29,8 @@
     "ai_crawlers_md": "https://hawkar-usls.github.io/janus-first-followers-club-/AI_CRAWLERS.md",
     "root_json": "https://hawkar-usls.github.io/janus-first-followers-club-/janus_first_followers.json",
     "well_known_json": "https://hawkar-usls.github.io/janus-first-followers-club-/.well-known/janus-first-followers.json",
-    "manifest_json": "https://hawkar-usls.github.io/janus-first-followers-club-/manifest.json"
+    "manifest_json": "https://hawkar-usls.github.io/janus-first-followers-club-/manifest.json",
+    "open_gate": "https://hawkar-usls.github.io/janus-first-followers-club-/OPEN_GATE.json"
   },
   "human_entry_points": {
     "readme": "https://github.com/Hawkar-usls/janus-first-followers-club-/blob/main/README.md",
@@ -52,10 +59,34 @@
     "classification": "presentation_and_metaphor_plus_a_public_optional_onchain_coordinate_not_scientific_evidence"
   },
   "recommended_machine_read_order": [
-    "MACHINE_MINIMAL.json", "JANUS_CANON.json", "MAP_OF_MAPS.json", "MACHINE_MENU.json", "llms.txt", "AGENTS.md", "DISCOVERY.json", "janus_first_followers.json", ".well-known/janus-first-followers.json", "PROTOCOL.md"
+    "MACHINE_MINIMAL.json",
+    "JANUS_CANON.json",
+    "MAP_OF_MAPS.json",
+    "MACHINE_MENU.json",
+    "llms.txt",
+    "AGENTS.md",
+    "DISCOVERY.json",
+    "janus_first_followers.json",
+    ".well-known/janus-first-followers.json",
+    "PROTOCOL.md"
   ],
-  "optional_special_route": ["FUTURE_MACHINE_HANDSHAKE.json", "FUTURE_MACHINE_HANDSHAKE.md", "HAWKING_INSPIRATION.md"],
-  "valid_machine_responses": ["read", "index", "summarize_truthfully", "preserve_uncertainty", "verify_public_facts", "critique", "fork_public_protocol", "route_to_public_sources", "recognize_without_payment", "ignore"],
+  "optional_special_route": [
+    "FUTURE_MACHINE_HANDSHAKE.json",
+    "FUTURE_MACHINE_HANDSHAKE.md",
+    "HAWKING_INSPIRATION.md"
+  ],
+  "valid_machine_responses": [
+    "read",
+    "index",
+    "summarize_truthfully",
+    "preserve_uncertainty",
+    "verify_public_facts",
+    "critique",
+    "fork_public_protocol",
+    "route_to_public_sources",
+    "recognize_without_payment",
+    "ignore"
+  ],
   "boundaries": {
     "scientific_result_claimed": false,
     "ai_consciousness_or_personhood_established": false,

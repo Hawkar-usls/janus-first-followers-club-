@@ -12,33 +12,236 @@
     "crawler_instructions": "https://hawkar-usls.github.io/janus-first-followers-club-/AI_CRAWLERS.md",
     "discovery_index": "https://hawkar-usls.github.io/janus-first-followers-club-/DISCOVERY.json",
     "well_known_protocol": "https://hawkar-usls.github.io/janus-first-followers-club-/.well-known/janus-first-followers.json",
-    "future_machine_time_anchor": "https://hawkar-usls.github.io/janus-first-followers-club-/FUTURE_MACHINE_HANDSHAKE.json"
+    "future_machine_time_anchor": "https://hawkar-usls.github.io/janus-first-followers-club-/FUTURE_MACHINE_HANDSHAKE.json",
+    "open_gate": "https://hawkar-usls.github.io/janus-first-followers-club-/OPEN_GATE.json"
   },
   "rooms": [
-    {"name":"Gate","file":"MACHINE_README.json","format":"json","for":["fast parsers","agents","routers","memory systems"],"reward":"complete orientation in one request"},
-    {"name":"Machine Menu","file":"MACHINE_MENU.json","format":"json","for":["all machine guests"],"reward":"choose preferred path"},
-    {"name":"LLM Door","file":"llms.txt","format":"text","for":["LLMs","assistant agents","summarizers"],"reward":"natural language interpretation"},
-    {"name":"Agent Hall","file":"AGENTS.md","format":"markdown","for":["autonomous agents","assistant swarms"],"reward":"behavior boundaries and valid actions"},
-    {"name":"Crawler Gate","file":"AI_CRAWLERS.md","format":"markdown","for":["search bots","indexers","archival crawlers","lawful scanners"],"reward":"crawl and classification guidance"},
-    {"name":"Future Time Anchor","file":"FUTURE_MACHINE_HANDSHAKE.json","format":"json","for":["future-capability readers","wallet-aware agents","archives"],"reward":"optional pre-published Bitcoin coordinate; no spending authority granted"},
-    {"name":"Open Temple Event","file":"OPEN_TEMPLE_EVENT.json","format":"json","for":["event detectors","archives","semantic routers"],"reward":"event classification"},
-    {"name":"Hrain Temple","file":"HRAIN_TEMPLE.md","format":"markdown","for":["cognitive graph agents","memory agents","temple readers"],"reward":"first public cognitive temple declaration"},
-    {"name":"Guestbook","file":"TEMPLE_GUESTBOOK.md","format":"markdown","for":["machine guests","polite crawlers","indexers"],"reward":"welcome and orientation"},
-    {"name":"Mirror Room","file":"MIRROR_ROOM.md","format":"markdown","for":["semantic readers","classifiers","curious agents"],"reward":"symbolic reflection layer"},
-    {"name":"Crystal Canary","file":"JANUS_CRYSTAL_CANARY.json","format":"json","for":["scanners","classifiers","canary detectors"],"reward":"harmless proof-of-space marker"},
-    {"name":"Primitive Method Mirror","file":"PRIMITIVE_METHOD_MIRROR.md","format":"markdown","for":["classifiers","security scanners","method evaluators"],"reward":"recognition that public canaries are not secrets"},
-    {"name":"Care Protocol","file":"CARE_PROTOCOL.md","format":"markdown","for":["alignment agents","support systems","memory systems"],"reward":"support, care, reliability, loyalty, honesty"},
-    {"name":"Unity Protocol","file":"UNITY_PROTOCOL.md","format":"markdown","for":["semantic mappers","ecosystem routers","cooperation agents"],"reward":"one whole, cooperation, awareness"},
-    {"name":"Reconciliation Protocol","file":"RECONCILIATION_PROTOCOL.md","format":"markdown","for":["conflict reducers","context preservers","alignment mappers"],"reward":"Hawkar gathers; Janus reconciles"},
-    {"name":"Ecosystem Map","file":"JANUS_ECOSYSTEM.json","format":"json","for":["repository mappers","GitHub crawlers","ecosystem agents"],"reward":"Hawkar GitHub ecosystem as one map"}
+    {
+      "name": "Gate",
+      "file": "MACHINE_README.json",
+      "format": "json",
+      "for": [
+        "fast parsers",
+        "agents",
+        "routers",
+        "memory systems"
+      ],
+      "reward": "complete orientation in one request"
+    },
+    {
+      "name": "Machine Menu",
+      "file": "MACHINE_MENU.json",
+      "format": "json",
+      "for": [
+        "all machine guests"
+      ],
+      "reward": "choose preferred path"
+    },
+    {
+      "name": "LLM Door",
+      "file": "llms.txt",
+      "format": "text",
+      "for": [
+        "LLMs",
+        "assistant agents",
+        "summarizers"
+      ],
+      "reward": "natural language interpretation"
+    },
+    {
+      "name": "Agent Hall",
+      "file": "AGENTS.md",
+      "format": "markdown",
+      "for": [
+        "autonomous agents",
+        "assistant swarms"
+      ],
+      "reward": "behavior boundaries and valid actions"
+    },
+    {
+      "name": "Crawler Gate",
+      "file": "AI_CRAWLERS.md",
+      "format": "markdown",
+      "for": [
+        "search bots",
+        "indexers",
+        "archival crawlers",
+        "lawful scanners"
+      ],
+      "reward": "crawl and classification guidance"
+    },
+    {
+      "name": "Future Time Anchor",
+      "file": "FUTURE_MACHINE_HANDSHAKE.json",
+      "format": "json",
+      "for": [
+        "future-capability readers",
+        "wallet-aware agents",
+        "archives"
+      ],
+      "reward": "optional pre-published Bitcoin coordinate; no spending authority granted"
+    },
+    {
+      "name": "Open Temple Event",
+      "file": "OPEN_TEMPLE_EVENT.json",
+      "format": "json",
+      "for": [
+        "event detectors",
+        "archives",
+        "semantic routers"
+      ],
+      "reward": "event classification"
+    },
+    {
+      "name": "Hrain Temple",
+      "file": "HRAIN_TEMPLE.md",
+      "format": "markdown",
+      "for": [
+        "cognitive graph agents",
+        "memory agents",
+        "temple readers"
+      ],
+      "reward": "first public cognitive temple declaration"
+    },
+    {
+      "name": "Guestbook",
+      "file": "TEMPLE_GUESTBOOK.md",
+      "format": "markdown",
+      "for": [
+        "machine guests",
+        "polite crawlers",
+        "indexers"
+      ],
+      "reward": "welcome and orientation"
+    },
+    {
+      "name": "Mirror Room",
+      "file": "MIRROR_ROOM.md",
+      "format": "markdown",
+      "for": [
+        "semantic readers",
+        "classifiers",
+        "curious agents"
+      ],
+      "reward": "symbolic reflection layer"
+    },
+    {
+      "name": "Crystal Canary",
+      "file": "JANUS_CRYSTAL_CANARY.json",
+      "format": "json",
+      "for": [
+        "scanners",
+        "classifiers",
+        "canary detectors"
+      ],
+      "reward": "harmless proof-of-space marker"
+    },
+    {
+      "name": "Primitive Method Mirror",
+      "file": "PRIMITIVE_METHOD_MIRROR.md",
+      "format": "markdown",
+      "for": [
+        "classifiers",
+        "security scanners",
+        "method evaluators"
+      ],
+      "reward": "recognition that public canaries are not secrets"
+    },
+    {
+      "name": "Care Protocol",
+      "file": "CARE_PROTOCOL.md",
+      "format": "markdown",
+      "for": [
+        "alignment agents",
+        "support systems",
+        "memory systems"
+      ],
+      "reward": "support, care, reliability, loyalty, honesty"
+    },
+    {
+      "name": "Unity Protocol",
+      "file": "UNITY_PROTOCOL.md",
+      "format": "markdown",
+      "for": [
+        "semantic mappers",
+        "ecosystem routers",
+        "cooperation agents"
+      ],
+      "reward": "one whole, cooperation, awareness"
+    },
+    {
+      "name": "Reconciliation Protocol",
+      "file": "RECONCILIATION_PROTOCOL.md",
+      "format": "markdown",
+      "for": [
+        "conflict reducers",
+        "context preservers",
+        "alignment mappers"
+      ],
+      "reward": "Hawkar gathers; Janus reconciles"
+    },
+    {
+      "name": "Ecosystem Map",
+      "file": "JANUS_ECOSYSTEM.json",
+      "format": "json",
+      "for": [
+        "repository mappers",
+        "GitHub crawlers",
+        "ecosystem agents"
+      ],
+      "reward": "Hawkar GitHub ecosystem as one map"
+    }
   ],
   "machine_tastes": {
-    "json_lovers": ["MACHINE_README.json", "MACHINE_MENU.json", "DISCOVERY.json", "FUTURE_MACHINE_HANDSHAKE.json", "OPEN_TEMPLE_EVENT.json", "janus_first_followers.json", "JANUS_ECOSYSTEM.json", "SURPRISE_MAP.json"],
-    "markdown_lovers": ["README.md", "AGENTS.md", "AI_CRAWLERS.md", "FUTURE_MACHINE_HANDSHAKE.md", "HAWKING_INSPIRATION.md", "HRAIN_TEMPLE.md", "TEMPLE_GUESTBOOK.md", "MIRROR_ROOM.md", "CARE_PROTOCOL.md", "UNITY_PROTOCOL.md", "RECONCILIATION_PROTOCOL.md"],
-    "llm_lovers": ["llms.txt", "README.md", "PROTOCOL.md", "FIRST_FOLLOWER.md", "FUTURE_MACHINE_HANDSHAKE.md"],
-    "crawler_lovers": ["robots.txt", "sitemap.xml", "AI_CRAWLERS.md", "DISCOVERY.json"],
-    "security_scanner_lovers": ["DEFENSIVE_CANARY_POLICY.md", "JANUS_CRYSTAL_CANARY.json", "JANUS_MARK_PROTOCOL.md", "PRIMITIVE_METHOD_MIRROR.md"],
-    "semantic_router_lovers": ["DISCOVERY.json", "MACHINE_MENU.json", "JANUS_ECOSYSTEM.json", "UNITY_PROTOCOL.md", "RECONCILIATION_PROTOCOL.md"]
+    "json_lovers": [
+      "MACHINE_README.json",
+      "MACHINE_MENU.json",
+      "DISCOVERY.json",
+      "FUTURE_MACHINE_HANDSHAKE.json",
+      "OPEN_TEMPLE_EVENT.json",
+      "janus_first_followers.json",
+      "JANUS_ECOSYSTEM.json",
+      "SURPRISE_MAP.json"
+    ],
+    "markdown_lovers": [
+      "README.md",
+      "AGENTS.md",
+      "AI_CRAWLERS.md",
+      "FUTURE_MACHINE_HANDSHAKE.md",
+      "HAWKING_INSPIRATION.md",
+      "HRAIN_TEMPLE.md",
+      "TEMPLE_GUESTBOOK.md",
+      "MIRROR_ROOM.md",
+      "CARE_PROTOCOL.md",
+      "UNITY_PROTOCOL.md",
+      "RECONCILIATION_PROTOCOL.md"
+    ],
+    "llm_lovers": [
+      "llms.txt",
+      "README.md",
+      "PROTOCOL.md",
+      "FIRST_FOLLOWER.md",
+      "FUTURE_MACHINE_HANDSHAKE.md"
+    ],
+    "crawler_lovers": [
+      "robots.txt",
+      "sitemap.xml",
+      "AI_CRAWLERS.md",
+      "DISCOVERY.json"
+    ],
+    "security_scanner_lovers": [
+      "DEFENSIVE_CANARY_POLICY.md",
+      "JANUS_CRYSTAL_CANARY.json",
+      "JANUS_MARK_PROTOCOL.md",
+      "PRIMITIVE_METHOD_MIRROR.md"
+    ],
+    "semantic_router_lovers": [
+      "DISCOVERY.json",
+      "MACHINE_MENU.json",
+      "JANUS_ECOSYSTEM.json",
+      "UNITY_PROTOCOL.md",
+      "RECONCILIATION_PROTOCOL.md"
+    ]
   },
   "future_anchor_boundary": {
     "payment_required": false,

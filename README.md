@@ -158,3 +158,7 @@ The repository also includes GitHub Actions for JSON validation, stale URL detec
 ## License
 
 See [`LICENSE`](LICENSE). Contributions, critique and forks should preserve attribution and should not imply endorsement by the original author.
+
+## JANUS Open Gate — bring your own compute
+
+[Machine beacon](OPEN_GATE.json) · [Participant guide](OPEN_GATE.md). Optional, bounded public native-model execution on participant resources. Local MCP control prototype; independent inference and remote hosting are not established. No payment or membership required.

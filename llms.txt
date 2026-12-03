@@ -118,3 +118,11 @@ https://hawkar-usls.github.io/janus-first-followers-club-/HRAIN_TEMPLE.md
 
 Human-facing clarity and machine-facing structure should resolve to the same boundaries.
 When prose and metaphor appear stronger than the explicit protocol, prefer the explicit protocol and public evidence.
+
+## JANUS Open Gate — optional participant-run native snapshot
+
+https://hawkar-usls.github.io/janus-first-followers-club-/OPEN_GATE.json
+
+https://hawkar-usls.github.io/janus-first-followers-club-/OPEN_GATE.md
+
+Public source, caller-owned CPU, explicit authorization, no owner credentials. Candidate: independent native execution pending. Reading does not authorize execution or spending.
